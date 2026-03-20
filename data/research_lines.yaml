@@ -1,0 +1,80 @@
+research_lines:
+  # --- ISPA/CINN ---
+  - id: cancer_epigenetics
+    lab_id: ispa_cinn
+    name: Epigenética del cáncer
+    description: >
+      Estudio de alteraciones epigenéticas (metilación de DNA, modificaciones de histonas)
+      en cáncer colorrectal, glioblastoma y otras neoplasias. Identificación de biomarcadores
+      epigenéticos para diagnóstico y pronóstico.
+
+  - id: aging_epigenetics
+    lab_id: ispa_cinn
+    name: Envejecimiento y epigenética
+    description: >
+      Estudio de firmas epigenéticas conservadas entre envejecimiento y cáncer.
+      Relojes epigenéticos transcriptómicos y de metilación de DNA.
+
+  - id: nanomedicine
+    lab_id: ispa_cinn
+    name: Nanomedicina y terapias epigenéticas
+    description: >
+      Desarrollo de sistemas de transporte y liberación de fármacos epigenéticos
+      basados en nanopartículas para terapia del cáncer.
+
+  - id: crispr_epigenome
+    lab_id: ispa_cinn
+    name: Edición del epigenoma con CRISPR/dCas9
+    description: >
+      Uso de herramientas CRISPR/dCas9-TET1 para modular la metilación de DNA
+      en promotores de genes supresores tumorales. Screens funcionales de
+      determinantes epigenéticos en cáncer colorrectal.
+
+  - id: chromatin_3d
+    lab_id: ispa_cinn
+    name: Organización 3D de la cromatina
+    description: >
+      Estudio del interactoma 3D de cromatina neuronal mediante Promoter Capture Hi-C.
+      Efectos del envejecimiento y el enriquecimiento ambiental sobre la estructura
+      tridimensional de la cromatina.
+
+  # --- ValMeiLab ---
+  - id: plant_proteomics
+    lab_id: valmeilab
+    name: Proteómica y metabolómica vegetal
+    description: >
+      Análisis proteómico y metabolómico de especies vegetales forestales y
+      modelo (Pinus radiata, P. pinaster, Chlamydomonas reinhardtii, Eucalyptus).
+      Desarrollo de protocolos multi-ómicos integrativos.
+
+  - id: abiotic_stress
+    lab_id: valmeilab
+    name: Estrés abiótico y memoria transgeneracional
+    description: >
+      Estudio de las respuestas al estrés por calor, sequía, UV y sus
+      combinaciones en plantas forestales. Memoria transgeneracional del estrés
+      mediada por mecanismos epigenéticos en cloroplasto y núcleo.
+
+  - id: forest_systems_biology
+    lab_id: valmeilab
+    name: Biología de sistemas en especies forestales
+    description: >
+      Integración multi-ómica (proteoma, metaboloma, transcriptoma, epigenoma)
+      en especies forestales huérfanas. Plataformas como Pra-GE-ATLAS para
+      Pinus radiata.
+
+  - id: plant_epigenetics
+    lab_id: valmeilab
+    name: Epigenética vegetal
+    description: >
+      Estudio de la metilación de DNA y acetilación de histonas durante el
+      desarrollo, diferenciación floral y respuesta a estrés en plantas.
+      Conservación de mecanismos epigenéticos en fotosíntesis.
+
+  - id: integrative_multiomics
+    lab_id: valmeilab
+    name: Multi-ómica integrativa
+    description: >
+      Desarrollo de pipelines y protocolos para aislamiento simultáneo de
+      metabolitos, DNA, RNA, proteínas. Herramientas bioinformáticas como
+      PlantFUNCO para genómica funcional integrativa.

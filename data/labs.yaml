@@ -1,0 +1,33 @@
+labs:
+  - id: ispa_cinn
+    name: Cancer Epigenetics and Nanomedicine Laboratory
+    short_name: ISPA/CINN
+    description: >
+      Research group focused on cancer epigenetics, aging, nanomedicine,
+      DNA methylation, CRISPR epigenome editing, and 3D chromatin organization.
+    affiliations:
+      - Nanomaterials and Nanotechnology Research Center (CINN-CSIC)
+      - Health Research Institute of Asturias (ISPA-FINBA)
+      - Institute of Oncology of Asturias (IUOPA)
+      - Rare Diseases CIBER (CIBERER), ISCIII
+      - Universidad de Oviedo
+    website: https://ispa-finba.es/investigacion/cancer/epigenetica-del-cancer-nanomedicina/
+    principal_investigators:
+      - Mario F. Fraga
+      - Agustín F. Fernández
+
+  - id: valmeilab
+    name: ValMeiLab - Plant Physiology and Systems Biology
+    short_name: ValMeiLab
+    description: >
+      Research group focused on plant proteomics, metabolomics, multi-omics,
+      abiotic stress responses, transgenerational epigenetic memory, and
+      systems biology in forest species.
+    affiliations:
+      - Dept. Organisms and Systems Biology (BOS), Universidad de Oviedo
+      - Faculty of Biology, Universidad de Oviedo
+      - Biotechnology Institute of Asturias
+    website: https://www.researchgate.net/lab/Luis-Valledor-Lab
+    principal_investigators:
+      - Luis Valledor González
+      - Mónica Meijón Vidal

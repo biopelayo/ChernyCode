@@ -1,0 +1,15 @@
+datasets:
+  # Datasets públicos conocidos - se completarán con fetch automático
+  # Formato: accession, source, title, description, organism, lab_id
+
+  # --- ISPA/CINN datasets ---
+  - accession: GSE199694
+    source: GEO
+    title: "CRISPR/dCas9-mediated DNA demethylation screen in colorectal cancer"
+    description: "Functional epigenetic determinants of colorectal cancer identified via dCas9-TET1 demethylation"
+    organism: Homo sapiens
+    lab_id: ispa_cinn
+
+  # --- ValMeiLab datasets ---
+  # To be populated by fetch_datasets.py script
+  # Known organisms: Pinus radiata, Pinus pinaster, Chlamydomonas reinhardtii, Eucalyptus globulus

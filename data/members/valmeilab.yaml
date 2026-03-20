@@ -1,0 +1,127 @@
+lab_id: valmeilab
+members:
+  # --- Active members ---
+  - full_name: Luis Valledor González
+    role: Co-PI, Profesor Titular
+    email: valledorluis@uniovi.es
+    orcid: null
+    status: active
+
+  - full_name: Mónica Meijón Vidal
+    role: Co-PI, Profesora Titular
+    email: meijonmonica@uniovi.es
+    orcid: null
+    status: active
+
+  - full_name: María Jesús Cañal Villanueva
+    role: Senior researcher
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: José Manuel Álvarez Díaz
+    role: Investigador
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Jesús Carballo Arribas
+    role: Investigador
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Candela Cuesta Moliner
+    role: Investigadora
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Mónica Escandón Martínez
+    role: Investigadora
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Jesús Pascual Vázquez
+    role: Investigador
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Sonia María Rodríguez Huerta
+    role: Investigadora
+    email: null
+    orcid: null
+    status: active
+
+  # --- Alumni ---
+  - full_name: Laura Lamelas Peñas
+    role: Ex-investigadora
+    email: null
+    orcid: null
+    status: alumni
+    years: "2018-2023"
+
+  - full_name: Cristina López-Hidalgo
+    role: Ex-investigadora
+    email: null
+    orcid: null
+    status: alumni
+    years: "2019-2024"
+
+  - full_name: María Carbó Muñoz
+    role: Ex-investigadora
+    email: null
+    orcid: null
+    status: alumni
+    years: "2018-2023"
+
+  - full_name: Sara Guerrero Recio
+    role: Ex-investigadora
+    email: null
+    orcid: null
+    status: alumni
+    years: "2020-2024"
+
+  - full_name: Lara García-Campa
+    role: Ex-investigadora
+    email: null
+    orcid: null
+    status: alumni
+    years: "2019-2024"
+
+  - full_name: Francisco Javier Colina Ruiz
+    role: Ex-investigador
+    email: null
+    orcid: null
+    status: alumni
+    years: "2014-2020"
+
+  - full_name: Víctor Fernández Roces
+    role: Ex-investigador
+    email: null
+    orcid: null
+    status: alumni
+    years: "2019-2024"
+
+  - full_name: Pelayo González de Lena Rodríguez
+    role: Ex-investigador
+    email: null
+    orcid: null
+    status: alumni
+    years: "2023-2025"
+
+  - full_name: David Morales Alonso
+    role: Ex-investigador
+    email: null
+    orcid: null
+    status: alumni
+    years: "2022-2025"
+
+  - full_name: Pedro Mendo Expósito
+    role: Ex-investigador
+    email: null
+    orcid: null
+    status: alumni
+    years: "2022-2024"

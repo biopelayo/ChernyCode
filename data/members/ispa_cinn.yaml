@@ -1,0 +1,109 @@
+lab_id: ispa_cinn
+members:
+  - full_name: Mario F. Fraga
+    role: PI, Profesor de Investigación CSIC
+    email: mffraga@cinn.es
+    orcid: null
+    status: active
+
+  - full_name: Agustín F. Fernández
+    role: Científico Titular, Director CINN
+    email: affernandez@cinn.es
+    orcid: null
+    status: active
+
+  - full_name: Juan Ramón Tejedor
+    role: Científico Titular / Ramón y Cajal
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Rocío G. Urdinguio
+    role: Postdoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: J. Kefauver
+    role: Postdoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Diego Quintana
+    role: Postdoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Virginia López Martínez
+    role: Ramón y Cajal
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Juan José Alba-Linares
+    role: Senior Researcher
+    email: jj.alba@cinn.es
+    orcid: "0000-0001-7189-7685"
+    status: active
+
+  - full_name: Annalisa Roberti
+    role: Investigadora
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Cristina Mangas
+    role: Investigadora
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Javier Gancedo-Verdejo
+    role: FPU Predoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Pablo Santamarina-Ojeda
+    role: Investigador
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: C. Martis
+    role: Predoctoral
+    email: c.martis@cinn.es
+    orcid: null
+    status: active
+
+  - full_name: L. Sainz
+    role: FPU Predoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: P. García Martín
+    role: Predoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Darío B.C.
+    role: Predoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: J.J. Fernández
+    role: Predoctoral
+    email: null
+    orcid: null
+    status: active
+
+  - full_name: Raúl Fernández Pérez
+    role: Ex-miembro (ahora IDIBAPS)
+    email: null
+    orcid: null
+    status: alumni
